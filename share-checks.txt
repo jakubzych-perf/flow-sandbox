@@ -1,0 +1,1 @@
+Share the argument checks of add() and subtract()
